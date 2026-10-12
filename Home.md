@@ -6,7 +6,7 @@ Sharon's workspace for prototyping in code. It frames any prototype and keeps ev
 
 **Hypothesis:** Stakeholders and developers would trust Sharon's handoff more if they could click through every state of a real prototype, with its notes and decisions beside it.
 
-**Problem to solve:** prototype work is scattered, so nobody (Sharon included) sees the whole picture, and clients want Figma files that coded prototypes don't produce.
+**Problem to solve:** prototype work is scattered, so nobody (Sharon included) sees the whole picture, and contract clients want Figma files that coded prototypes don't produce.
 
 **What does success look like?** For one real project, every prototype state lands in Figma in one pass with no redrawing, and 3 of 3 first-time viewers find a state, its notes and its version in under a minute.
 
