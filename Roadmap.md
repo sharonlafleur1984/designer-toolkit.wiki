@@ -4,13 +4,13 @@
 
 | Now | Next | Later |
 |---|---|---|
-| **Can the toolkit shell frame any prototype?** A rebuilt toolbar and prototype details page for notes, ideas, copy and docs. | **Can a finished state reach Figma without redrawing?** Every state captured to Figma, and every deploy saved as a version. | **Does it read as mine and hold up?** The quiet skin in Storybook, plus heuristic and accessibility checks per state. |
+| **Can one shell frame any prototype?** A rebuilt toolbar and a details page for notes, ideas, copy and docs. | **Can a finished state reach Figma without redrawing?** Every state captured to Figma, and every deploy saved as a version. | **Does it read as mine and hold up?** The quiet skin in Storybook, plus heuristic and accessibility checks per state. |
 
 ## Milestones
 
 | Milestone | Done when | Timing |
 |---|---|---|
-| Runs on its own | Every page renders correctly |
+| Runs on its own | Every page renders with zero requests to BambooHR's servers | Not set yet |
 | Shell rebuilt | The toolbar switches version, persona and page state through the existing message contract, with tests | Not set yet |
 | Details page | Each prototype has a details page with notes, ideas, copy and docs, saved in Supabase | Not set yet |
 | Notes from the shared link | A note left on a Netlify link shows on the details page | Not set yet |
