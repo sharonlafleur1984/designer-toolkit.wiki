@@ -18,16 +18,11 @@ Sharon's workspace for prototyping in code. It frames any prototype and keeps ev
 | **Who it's for** | Sharon first. Hiring managers and developers see what she shares. |
 | **Next milestone** | Shell rebuilt (not set yet) |
 
-Where we're going: [Roadmap](Roadmap). What it must do: [Spec](Spec). How it looks: [Skin](Skin). Every idea: [Backlog](Backlog). Why things were decided: [Decisions](Decisions).
-
 ## Needs your decision
 
 *   How should states get to Figma?
-*   Who can leave notes on a shared link?
-*   What's the one accent color?
-*   Which free font replaces Fields in the BambooHR prototypes?
-
-Each one has a recommendation in [Spec, Open decisions](Spec#open-decisions).
+*   Who can leave comments on a shared link?
+*   What's the look and feel?
 
 ## Links
 
