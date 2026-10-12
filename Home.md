@@ -4,7 +4,7 @@
 
 Sharon's workspace for prototyping in code. It frames any prototype and keeps every state, note, idea, copy decision, check and version in one place, then sends the finished states to Figma.
 
-**Hypothesis:** hiring managers and developers would trust Sharon's handoff more if they could click through every state of a real prototype, with its notes and decisions beside it.
+**Hypothesis:** Stakeholders and developers would trust Sharon's handoff more if they could click through every state of a real prototype, with its notes and decisions beside it.
 
 **Problem to solve:** prototype work is scattered, so nobody (Sharon included) sees the whole picture, and clients want Figma files that coded prototypes don't produce.
 
